@@ -5,7 +5,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg"><img src="assets/merged-light.svg" width="100%" alt="Some of the projects that merged my pull requests"></picture>
 
 
-a href="https://enezmeric.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Enez Meriç Karakaya, computer engineer. Web, mobile and server-side products, built end to end and kept running."></picture></a>
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Enez Meriç Karakaya, computer engineer. Web, mobile and server-side products, built end to end and kept running."></picture></a>
 
 
 
